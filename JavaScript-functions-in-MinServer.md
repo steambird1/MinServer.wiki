@@ -25,7 +25,31 @@ toJSDictionary(obj)  // Transfer 'MinServer Key-Value Object' to JavaScript dict
 var m = new mslib(); // MinServer basic functions, use as instances
 with (m) {
 
-// To be implemented ...
+var a = auth(uid, passwd); // authorize with given UID and password, returns msuser object
+with (a) {
+
+var b = openfile(filename, operate); // Open file like fopen(). returns msfile object
+with (b) {
+
+read(); // Like gets()
+write(); // Like puts() but without automaticly '\n'
+eof(); // Like feof()
+close(); // Like fclose()
+
+}
+
+chown(filename, chto); // Change the owner of specified file to another one.
+chperm(filename, chto, perm); // Give somebody some permission. You have to be owner.
+// Permissions are: 4-Read, 2-Write, 1-Append.
+modify(new_pass); // Change password
+logout(); // Logout
+
+}
+
+register(passwd, [uid]); // register. an UID will be returned if not given.
 
 }
 ```
+### Exceptions
+There is a exception class `msexception`.
+It contains error ID (`errid`) and description (`message`).
