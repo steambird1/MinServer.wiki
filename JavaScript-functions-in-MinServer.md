@@ -15,6 +15,8 @@ head_args // Parameters in request head
 url_args // Parameters in URL
 post_args // Parameters in POST data (requires 'enctype=multipart/form-data' in HTML form tag)
 
+ip_address // Current client IP address
+
 }
 ```
 ## Libraries and utilities
@@ -47,6 +49,11 @@ logout(); // Logout
 }
 
 register(passwd, [uid]); // register. an UID will be returned if not given.
+request(operator, path, content); // Directly create request
+status(); // Get XHObject state
+call(dll, [parameter], [method], [content]); // Call DLL with specified data
+file_query(token); // Get the file name of token
+user_query(token); // Get the user name of token
 
 }
 ```
