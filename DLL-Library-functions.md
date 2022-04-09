@@ -1,5 +1,5 @@
 # Warning
-The content of this page is deprecated and not vaild for any version after v3.0 (included).
+The content of this page is abandoned after version 3.0.
 For these versions, use VBS instead.
 
 ----------
